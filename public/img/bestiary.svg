@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Bestiary of the Northern Wilds">
+  <path d="M56 30 L144 30 L144 122 L56 122 Z" fill="#5a3d24"/>
+  <rect x="56" y="30" width="12" height="92" fill="#22301f"/>
+  <path d="M100 52 L108 68 L124 70 L112 82 L116 98 L100 90 L84 98 L88 82 L76 70 L92 68 Z" fill="#c2992e"/>
+  <rect x="80" y="108" width="52" height="4" fill="#ead9a4"/>
+</svg>

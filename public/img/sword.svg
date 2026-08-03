@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Duskfang Shortsword">
+  <path d="M140 22 L158 40 L86 112 L68 94 Z" fill="#b8c0c8"/>
+  <path d="M140 22 L158 40 L122 76 L104 58 Z" fill="#8fb7d4"/>
+  <path d="M96 84 L114 102 L102 114 L84 96 Z" fill="#c2992e"/>
+  <rect x="56" y="98" width="40" height="12" rx="6" transform="rotate(45 76 104)" fill="#22301f"/>
+  <circle cx="56" cy="124" r="7" fill="#c2992e"/>
+</svg>

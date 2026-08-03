@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Champion's Field Tunic">
+  <path d="M78 28 L60 40 L38 66 L54 80 L64 70 L64 128 L136 128 L136 70 L146 80 L162 66 L140 40 L122 28 C116 40 84 40 78 28 Z" fill="#234f3b"/>
+  <path d="M78 28 C84 40 116 40 122 28 L112 24 C108 32 92 32 88 24 Z" fill="#22301f"/>
+  <path d="M100 46 L104 56 L96 56 Z" fill="#c2992e"/>
+  <rect x="64" y="112" width="72" height="8" fill="#22301f"/>
+</svg>

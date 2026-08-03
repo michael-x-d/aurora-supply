@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Dungeon Cartographer's Atlas">
+  <path d="M48 36 L48 116 L84 106 L116 116 L152 106 L152 26 L116 36 L84 26 Z" fill="#ead9a4"/>
+  <path d="M84 26 L84 106 M116 36 L116 116" stroke="#c9b06a" stroke-width="3"/>
+  <path d="M60 90 L74 74 L94 84 L112 62 L132 70" stroke="#a43b3b" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+  <path d="M132 62 L140 70 M140 62 L132 70" stroke="#a43b3b" stroke-width="4"/>
+  <circle cx="62" cy="46" r="8" fill="none" stroke="#234f3b" stroke-width="3"/>
+  <path d="M62 38 L62 34 M62 58 L62 54" stroke="#234f3b" stroke-width="3"/>
+</svg>

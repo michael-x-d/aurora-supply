@@ -1,0 +1,179 @@
+[
+  {
+    "id": "AUR-1001",
+    "createdAt": "2026-07-02T14:10:00.000Z",
+    "email": "dana@example.com",
+    "status": "fulfilled",
+    "items": [
+      {
+        "productId": "p_aurora_lamp",
+        "qty": 1,
+        "unitPrice": 49.99
+      },
+      {
+        "productId": "p_borealis_notebook",
+        "qty": 2,
+        "unitPrice": 12.99
+      }
+    ],
+    "subtotal": 75.97,
+    "tax": 6.65,
+    "shipping": 0,
+    "total": 82.62
+  },
+  {
+    "id": "AUR-1002",
+    "createdAt": "2026-07-06T09:32:00.000Z",
+    "email": "sam@example.com",
+    "status": "paid",
+    "items": [
+      {
+        "productId": "p_solstice_speaker",
+        "qty": 1,
+        "unitPrice": 129.95
+      }
+    ],
+    "subtotal": 129.95,
+    "tax": 11.37,
+    "shipping": 0,
+    "total": 141.32
+  },
+  {
+    "id": "AUR-1003",
+    "createdAt": "2026-07-30T05:38:36.017Z",
+    "status": "paid",
+    "email": "abc@example.com",
+    "items": [
+      {
+        "productId": "p_polar_mug",
+        "qty": 1,
+        "unitPrice": 24.5
+      }
+    ],
+    "subtotal": 24.5,
+    "discount": 0,
+    "tax": 2.14,
+    "shipping": 6.5,
+    "total": 33.14
+  },
+  {
+    "id": "AUR-1004",
+    "createdAt": "2026-07-30T08:19:08.830Z",
+    "status": "paid",
+    "email": "abc@example.com",
+    "items": [
+      {
+        "productId": "p_aurora_lamp",
+        "qty": 2,
+        "unitPrice": 49.99
+      }
+    ],
+    "subtotal": 99.98,
+    "discount": 0,
+    "tax": 8.75,
+    "shipping": 0,
+    "total": 108.73
+  },
+  {
+    "id": "AUR-1005",
+    "createdAt": "2026-07-30T08:20:47.639Z",
+    "status": "paid",
+    "email": "adsfdas@sdfads",
+    "items": [
+      {
+        "productId": "p_polar_mug",
+        "qty": 5,
+        "unitPrice": 24.5
+      }
+    ],
+    "subtotal": 122.5,
+    "discount": 0,
+    "tax": 10.72,
+    "shipping": 0,
+    "total": 133.22
+  },
+  {
+    "id": "AUR-1001",
+    "createdAt": "2026-07-30T10:03:01.162Z",
+    "status": "paid",
+    "email": "abc@abc",
+    "items": [
+      {
+        "productId": "p_aurora_lamp",
+        "qty": 1,
+        "unitPrice": 49.99
+      },
+      {
+        "productId": "p_polar_mug",
+        "qty": 1,
+        "unitPrice": 24.5
+      },
+      {
+        "productId": "p_tundra_backpack",
+        "qty": 1,
+        "unitPrice": 89
+      }
+    ],
+    "subtotal": 163.49,
+    "discount": 0,
+    "tax": 14.31,
+    "shipping": 0,
+    "total": 177.8
+  },
+  {
+    "id": "AUR-1002",
+    "createdAt": "2026-07-30T10:06:52.554Z",
+    "status": "paid",
+    "email": "aa@aa",
+    "items": [
+      {
+        "productId": "p_aurora_lamp",
+        "qty": 1,
+        "unitPrice": 49.99
+      },
+      {
+        "productId": "p_polar_mug",
+        "qty": 1,
+        "unitPrice": 24.5
+      },
+      {
+        "productId": "p_tundra_backpack",
+        "qty": 1,
+        "unitPrice": 89
+      }
+    ],
+    "subtotal": 163.49,
+    "discount": 0,
+    "tax": 14.31,
+    "shipping": 0,
+    "total": 177.8
+  },
+  {
+    "id": "AUR-1003",
+    "createdAt": "2026-07-30T10:07:12.607Z",
+    "status": "paid",
+    "email": "aa@aa",
+    "items": [
+      {
+        "productId": "p_aurora_lamp",
+        "qty": 1,
+        "unitPrice": 49.99
+      },
+      {
+        "productId": "p_polar_mug",
+        "qty": 1,
+        "unitPrice": 24.5
+      },
+      {
+        "productId": "p_tundra_backpack",
+        "qty": 1,
+        "unitPrice": 89
+      }
+    ],
+    "subtotal": 163.49,
+    "discount": 0,
+    "tax": 14.31,
+    "shipping": 0,
+    "total": 177.8
+  }
+]

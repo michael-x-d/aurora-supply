@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Clockwork Grapnel">
+  <path d="M118 46 C104 32 118 18 130 26 M118 46 C132 60 146 46 138 34 M118 46 C104 60 90 46 98 34" stroke="#b8c0c8" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="118" cy="46" r="8" fill="#c2992e"/>
+  <path d="M118 54 C118 84 84 78 70 96 C58 112 66 126 80 128" stroke="#5a3d24" stroke-width="5" fill="none"/>
+  <rect x="76" y="112" width="36" height="20" rx="6" fill="#22301f"/>
+  <circle cx="94" cy="122" r="6" fill="#c2992e"/>
+</svg>

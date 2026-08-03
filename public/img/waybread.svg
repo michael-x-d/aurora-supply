@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Waybread Rations">
+  <path d="M46 96 L100 68 L154 96 L100 124 Z" fill="#3f7d4e"/>
+  <path d="M46 96 L100 68 L100 124 Z" fill="#234f3b"/>
+  <path d="M60 74 L114 46 L168 74 L114 102 Z" fill="#ead9a4"/>
+  <path d="M74 74 L128 46 M88 82 L142 54 M102 88 L156 60" stroke="#d8c07c" stroke-width="3"/>
+  <path d="M60 74 L114 46 L114 102 Z" fill="#e0cc8f"/>
+</svg>

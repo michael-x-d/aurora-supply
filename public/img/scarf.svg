@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Firescale Scarf">
+  <path d="M50 44 C80 26 120 26 150 44 L150 66 C120 48 80 48 50 66 Z" fill="#a43b3b"/>
+  <path d="M96 58 L96 118 L118 118 L118 56" fill="#c2542e"/>
+  <path d="M96 118 L96 132 M103 118 L103 132 M110 118 L110 132 M117 118 L117 132" stroke="#a43b3b" stroke-width="4"/>
+  <circle cx="70" cy="48" r="4" fill="#ead9a4"/>
+  <circle cx="100" cy="42" r="4" fill="#ead9a4"/>
+  <circle cx="130" cy="48" r="4" fill="#ead9a4"/>
+  <circle cx="107" cy="76" r="4" fill="#ead9a4"/>
+  <circle cx="107" cy="98" r="4" fill="#ead9a4"/>
+</svg>

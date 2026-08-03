@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Solstice Bluetooth Speaker">
+  <!-- power button -->
+  <rect x="88" y="34" width="24" height="8" rx="4" fill="#c2992e"/>
+  <!-- body -->
+  <rect x="46" y="42" width="108" height="72" rx="12" fill="#22301f"/>
+  <!-- woofer -->
+  <circle cx="82" cy="78" r="22" fill="#2f6b4f"/>
+  <circle cx="82" cy="78" r="11" fill="#234f3b"/>
+  <circle cx="82" cy="78" r="4" fill="#c2992e"/>
+  <!-- tweeter -->
+  <circle cx="126" cy="78" r="12" fill="#2f6b4f"/>
+  <circle cx="126" cy="78" r="4" fill="#c2992e"/>
+  <!-- feet -->
+  <rect x="58" y="114" width="20" height="8" rx="4" fill="#234f3b"/>
+  <rect x="122" y="114" width="20" height="8" rx="4" fill="#234f3b"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Alchemist's Folio">
+  <path d="M100 34 C86 26 66 26 54 32 L54 118 C66 112 86 112 100 120 C114 112 134 112 146 118 L146 32 C134 26 114 26 100 34 Z" fill="#ead9a4"/>
+  <path d="M100 34 L100 120" stroke="#c9b06a" stroke-width="4"/>
+  <path d="M64 48 L90 48 M64 62 L90 62 M64 76 L88 76 M110 48 L136 48 M110 62 L136 62" stroke="#8a7440" stroke-width="3"/>
+  <circle cx="122" cy="88" r="10" fill="none" stroke="#234f3b" stroke-width="3"/>
+  <path d="M122 78 L122 70" stroke="#234f3b" stroke-width="3"/>
+</svg>

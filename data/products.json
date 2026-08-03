@@ -1,0 +1,342 @@
+[
+  {
+    "id": "p_aurora_lamp",
+    "slug": "aurora-desk-lamp",
+    "name": "Aurora Desk Lamp",
+    "category": "lighting",
+    "price": 49.99,
+    "description": "A warm-dimming desk lamp with a machined aluminium arm. Our bestseller.",
+    "image": "/img/lamp.svg",
+    "tags": ["bestseller", "warm"]
+  },
+  {
+    "id": "p_polar_mug",
+    "slug": "polar-travel-mug",
+    "name": "Polar Travel Mug",
+    "category": "kitchen",
+    "price": 24.5,
+    "description": "Double-walled 400ml mug. Keeps coffee hot for six hours.",
+    "image": "/img/mug.svg",
+    "tags": ["insulated"]
+  },
+  {
+    "id": "p_tundra_backpack",
+    "slug": "tundra-daypack",
+    "name": "Tundra Daypack",
+    "category": "bags",
+    "price": 89.0,
+    "description": "22L weatherproof daypack with a padded laptop sleeve.",
+    "image": "/img/backpack.svg",
+    "tags": ["weatherproof", "bestseller"]
+  },
+  {
+    "id": "p_borealis_notebook",
+    "slug": "borealis-notebook",
+    "name": "Borealis Notebook",
+    "category": "stationery",
+    "price": 12.99,
+    "description": "Dot-grid notebook, 180 pages, lies flat.",
+    "image": "/img/notebook.svg",
+    "tags": []
+  },
+  {
+    "id": "p_solstice_speaker",
+    "slug": "solstice-speaker",
+    "name": "Solstice Bluetooth Speaker",
+    "category": "audio",
+    "price": 129.95,
+    "description": "Pocket speaker with 12-hour battery and IP67 water resistance.",
+    "image": "/img/speaker.svg",
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "p_glacier_bottle",
+    "slug": "glacier-water-bottle",
+    "name": "Glacier Water Bottle",
+    "category": "kitchen",
+    "price": 19.0,
+    "description": "1L insulated bottle. Fits most cup holders.",
+    "image": "/img/bottle.svg",
+    "tags": ["insulated"]
+  },
+  {
+    "id": "p_wanderers_cloak",
+    "slug": "wanderers-cloak",
+    "name": "Wanderer's Cloak",
+    "category": "clothing",
+    "price": 149.0,
+    "description": "Woven from midnight wool with a leaf-shaped clasp. Keeps the rain out and, according to several returning customers, makes you strangely hard to notice.",
+    "image": "/img/cloak.svg",
+    "tags": ["exotic", "weatherproof"]
+  },
+  {
+    "id": "p_seven_league_boots",
+    "slug": "seven-league-boots",
+    "name": "Seven-League Boots",
+    "category": "clothing",
+    "price": 349.0,
+    "description": "Broken-in leather boots that cover astonishing ground. Warranty void if used to outrun consequences.",
+    "image": "/img/boots.svg",
+    "tags": ["exotic", "rare"]
+  },
+  {
+    "id": "p_firescale_scarf",
+    "slug": "firescale-scarf",
+    "name": "Firescale Scarf",
+    "category": "clothing",
+    "price": 38.5,
+    "description": "Hand-knitted in an overlapping dragon-scale pattern. Warm enough for a mountain pass, stylish enough for the tavern.",
+    "image": "/img/scarf.svg",
+    "tags": ["handmade", "warm"]
+  },
+  {
+    "id": "p_champions_tunic",
+    "slug": "champions-field-tunic",
+    "name": "Champion's Field Tunic",
+    "category": "clothing",
+    "price": 74.0,
+    "description": "A hard-wearing green tunic beloved by heroes who wake up in strange places. Pairs well with a sword you found in the woods.",
+    "image": "/img/tunic.svg",
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "p_starry_fjord_painting",
+    "slug": "starry-fjord-oil-painting",
+    "name": "Starry Fjord (Oil on Canvas)",
+    "category": "art",
+    "price": 620.0,
+    "description": "A swirling night sky over a northern fjord, painted by an artist who insisted the stars really do move like that.",
+    "image": "/img/painting.svg",
+    "tags": ["one-of-a-kind"]
+  },
+  {
+    "id": "p_kodama_figurine",
+    "slug": "kodama-garden-figurine",
+    "name": "Kodama Garden Figurine",
+    "category": "art",
+    "price": 45.0,
+    "description": "A small white forest spirit carved from birch. Its head rattles softly when the woods are healthy.",
+    "image": "/img/figurine.svg",
+    "tags": ["handmade", "exotic"]
+  },
+  {
+    "id": "p_lullaby_music_box",
+    "slug": "otherworld-music-box",
+    "name": "Otherworld Music Box",
+    "category": "art",
+    "price": 88.0,
+    "description": "Brass music box that plays a lullaby nobody remembers learning. Some customers swear it opens doors.",
+    "image": "/img/musicbox.svg",
+    "tags": ["exotic"]
+  },
+  {
+    "id": "p_crimson_vigor_potion",
+    "slug": "crimson-vigor-potion",
+    "name": "Crimson Vigor Potion",
+    "category": "consumables",
+    "price": 15.0,
+    "description": "Restores exactly 50 HP. Tastes of cherries and poor decisions. Not evaluated by any guild of physicians.",
+    "image": "/img/potion-red.svg",
+    "tags": ["bestseller", "consumable"]
+  },
+  {
+    "id": "p_verdant_stamina_elixir",
+    "slug": "verdant-stamina-elixir",
+    "name": "Verdant Stamina Elixir",
+    "category": "consumables",
+    "price": 18.0,
+    "description": "For climbing towers, cliffs, and social ladders. The green wheel of energy in your mind's eye refills completely.",
+    "image": "/img/potion-green.svg",
+    "tags": ["consumable"]
+  },
+  {
+    "id": "p_waybread_rations",
+    "slug": "waybread-rations-8pk",
+    "name": "Waybread Rations (8 pk)",
+    "category": "consumables",
+    "price": 22.0,
+    "description": "One small bite fills the stomach of a grown traveler. Wrapped in leaves that keep it fresh for an entire quest.",
+    "image": "/img/waybread.svg",
+    "tags": ["consumable", "trail"]
+  },
+  {
+    "id": "p_silver_court_tea",
+    "slug": "silver-court-moon-tea",
+    "name": "Moon Tea of the Silver Court",
+    "category": "consumables",
+    "price": 27.5,
+    "description": "Loose-leaf tea harvested under a full moon. Steep three minutes for calm, five for prophetic dreams.",
+    "image": "/img/tea.svg",
+    "tags": ["consumable", "exotic"]
+  },
+  {
+    "id": "p_duskfang_shortsword",
+    "slug": "duskfang-shortsword",
+    "name": "Duskfang Shortsword",
+    "category": "equipment",
+    "price": 480.0,
+    "description": "Forged from meteoric iron; the blade glows faintly blue when trouble is near. Display stand included.",
+    "image": "/img/sword.svg",
+    "tags": ["rare", "exotic"]
+  },
+  {
+    "id": "p_aegis_round_shield",
+    "slug": "aegis-round-shield",
+    "name": "Aegis Round Shield",
+    "category": "equipment",
+    "price": 310.0,
+    "description": "Oak and steel, re-rimmed twice. It has seen worse, and it will see worse again.",
+    "image": "/img/shield.svg",
+    "tags": ["rare"]
+  },
+  {
+    "id": "p_everburn_lantern",
+    "slug": "everburn-lantern",
+    "name": "Everburn Lantern",
+    "category": "equipment",
+    "price": 135.0,
+    "description": "A cold blue flame that never needs oil. The wisp inside signed a fair, fixed-term contract — we checked.",
+    "image": "/img/lantern.svg",
+    "tags": ["exotic", "bestseller"]
+  },
+  {
+    "id": "p_clockwork_grapnel",
+    "slug": "clockwork-grapnel",
+    "name": "Clockwork Grapnel",
+    "category": "equipment",
+    "price": 199.0,
+    "description": "Spring-loaded grappling hook with 15m of dwarven-braided line. Satisfying ka-chunk guaranteed.",
+    "image": "/img/grapnel.svg",
+    "tags": ["exotic"]
+  },
+  {
+    "id": "p_band_quiet_footsteps",
+    "slug": "band-of-quiet-footsteps",
+    "name": "Band of Quiet Footsteps",
+    "category": "jewelry",
+    "price": 999.99,
+    "description": "A plain gold band, warm to the touch. Wearers report feeling wonderfully overlooked. Please do not take it anywhere volcanic.",
+    "image": "/img/ring.svg",
+    "tags": ["rare", "exotic"]
+  },
+  {
+    "id": "p_frostgem_amulet",
+    "slug": "frostgem-amulet",
+    "name": "Frostgem Amulet",
+    "category": "jewelry",
+    "price": 265.0,
+    "description": "A sliver of glacier ice set in silver that never melts. Cool against the skin in every season.",
+    "image": "/img/amulet.svg",
+    "tags": ["exotic"]
+  },
+  {
+    "id": "p_silver_laurel_circlet",
+    "slug": "silver-laurel-circlet",
+    "name": "Silver Laurel Circlet",
+    "category": "jewelry",
+    "price": 180.0,
+    "description": "Hand-hammered laurel leaves in polished silver. For coronations, solstice feasts, and very formal Tuesdays.",
+    "image": "/img/circlet.svg",
+    "tags": ["handmade"]
+  },
+  {
+    "id": "p_northern_bestiary",
+    "slug": "bestiary-of-the-northern-wilds",
+    "name": "Bestiary of the Northern Wilds",
+    "category": "books",
+    "price": 56.0,
+    "description": "Field notes on drowners, leshens, and worse, annotated by a white-haired professional who charges extra for griffins.",
+    "image": "/img/bestiary.svg",
+    "tags": ["reference"]
+  },
+  {
+    "id": "p_alchemists_folio",
+    "slug": "alchemists-folio",
+    "name": "Alchemist's Folio",
+    "category": "books",
+    "price": 64.0,
+    "description": "Three hundred recipes, from healing salves to a soup that is technically a potion. Stains included at no extra charge.",
+    "image": "/img/folio.svg",
+    "tags": ["reference"]
+  },
+  {
+    "id": "p_cartographers_atlas",
+    "slug": "dungeon-cartographers-atlas",
+    "name": "Dungeon Cartographer's Atlas",
+    "category": "books",
+    "price": 92.0,
+    "description": "The maps redraw themselves as the dungeons shift. We solemnly swear it is up to date.",
+    "image": "/img/atlas.svg",
+    "tags": ["exotic", "reference"]
+  },
+  {
+    "id": "p_bottled_aurora",
+    "slug": "bottled-aurora-essence",
+    "name": "Bottled Aurora Essence",
+    "category": "essences",
+    "price": 240.0,
+    "description": "A ribbon of the northern lights, captured at midnight and sealed in crystal. Our namesake and our pride. Glows green, then violet, then somewhere in between.",
+    "image": "/img/essence-aurora.svg",
+    "tags": ["rare", "exotic", "bestseller"]
+  },
+  {
+    "id": "p_phoenix_ash_vial",
+    "slug": "phoenix-ash-vial",
+    "name": "Phoenix Ash Vial",
+    "category": "essences",
+    "price": 500.0,
+    "description": "Ash gathered (with permission) after a scheduled rebirth. Traditionally carried by adventurers who plan to be revived exactly once.",
+    "image": "/img/essence-ash.svg",
+    "tags": ["rare"]
+  },
+  {
+    "id": "p_moonwell_water",
+    "slug": "moonwell-water",
+    "name": "Moonwell Water",
+    "category": "essences",
+    "price": 120.0,
+    "description": "Drawn from a forest well that reflects only the moon, regardless of the hour. Faintly luminous. Do not carbonate.",
+    "image": "/img/essence-moon.svg",
+    "tags": ["exotic"]
+  },
+  {
+    "id": "p_griffin_feather",
+    "slug": "griffin-feather-quill",
+    "name": "Griffin Feather Quill",
+    "category": "monster-parts",
+    "price": 85.0,
+    "description": "A molted primary feather, ethically gathered from a nesting cliff and cut into a superb quill. Writes with unearned confidence.",
+    "image": "/img/feather.svg",
+    "tags": ["ethically-sourced", "exotic"]
+  },
+  {
+    "id": "p_wyvern_scale",
+    "slug": "molted-wyvern-scale",
+    "name": "Molted Wyvern Scale",
+    "category": "monster-parts",
+    "price": 150.0,
+    "description": "Palm-sized, iridescent, and harder than steel. Popular with smiths, alchemists, and people who collect dramatic paperweights.",
+    "image": "/img/scale.svg",
+    "tags": ["ethically-sourced", "rare"]
+  },
+  {
+    "id": "p_direwolf_fang",
+    "slug": "direwolf-fang-shed",
+    "name": "Direwolf Fang (Naturally Shed)",
+    "category": "monster-parts",
+    "price": 70.0,
+    "description": "Direwolves shed a fang each winter; our supplier follows the pack and picks up after them. Drilled for a cord.",
+    "image": "/img/fang.svg",
+    "tags": ["ethically-sourced"]
+  },
+  {
+    "id": "p_slime_core",
+    "slug": "stabilized-slime-core",
+    "name": "Stabilized Slime Core",
+    "category": "monster-parts",
+    "price": 32.0,
+    "description": "The bouncy blue heart of a friendly slime, humanely stabilized. Wobbles when it senses treasure. Or when poked.",
+    "image": "/img/slime.svg",
+    "tags": ["exotic", "bestseller"]
+  }
+]

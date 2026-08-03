@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Silver Laurel Circlet">
+  <path d="M40 92 C40 56 160 56 160 92" stroke="#b8c0c8" stroke-width="8" fill="none"/>
+  <g fill="#b8c0c8">
+    <ellipse cx="58" cy="72" rx="10" ry="5" transform="rotate(-32 58 72)"/>
+    <ellipse cx="76" cy="62" rx="10" ry="5" transform="rotate(-18 76 62)"/>
+    <ellipse cx="124" cy="62" rx="10" ry="5" transform="rotate(18 124 62)"/>
+    <ellipse cx="142" cy="72" rx="10" ry="5" transform="rotate(32 142 72)"/>
+  </g>
+  <circle cx="100" cy="58" r="7" fill="#c2992e"/>
+</svg>

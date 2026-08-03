@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Glacier Water Bottle">
+  <!-- cap -->
+  <rect x="86" y="14" width="28" height="14" rx="3" fill="#22301f"/>
+  <!-- neck -->
+  <polygon points="88,28 112,28 118,46 82,46" fill="#234f3b"/>
+  <!-- body -->
+  <rect x="78" y="46" width="44" height="90" rx="12" fill="#2f6b4f"/>
+  <!-- side shading -->
+  <path d="M110 46h0a12 12 0 0 1 12 12v66a12 12 0 0 1-12 12z" fill="#234f3b"/>
+  <!-- label -->
+  <rect x="78" y="76" width="44" height="26" fill="#fdfbf2"/>
+  <polygon points="100,81 107,93 93,93" fill="#c2992e"/>
+  <rect x="78" y="98" width="44" height="4" fill="#c2992e"/>
+</svg>

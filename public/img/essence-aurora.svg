@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Bottled Aurora Essence">
+  <rect x="93" y="18" width="14" height="14" fill="#b8c0c8"/>
+  <rect x="90" y="14" width="20" height="8" fill="#22301f"/>
+  <path d="M93 32 L86 44 L86 118 C86 126 114 126 114 118 L114 44 L107 32 Z" fill="#dfe6ea"/>
+  <path d="M90 56 C98 48 102 64 110 56 L110 116 C102 122 98 118 90 116 Z" fill="#234f3b" opacity="0.55"/>
+  <path d="M90 64 C98 56 104 74 110 64" stroke="#6d4aa0" stroke-width="5" fill="none" opacity="0.8"/>
+  <path d="M90 84 C98 76 104 94 110 84" stroke="#3f7d4e" stroke-width="5" fill="none" opacity="0.9"/>
+  <circle cx="96" cy="104" r="3" fill="#ead9a4"/>
+</svg>

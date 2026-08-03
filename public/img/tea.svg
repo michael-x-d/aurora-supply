@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Moon Tea of the Silver Court">
+  <rect x="58" y="60" width="70" height="64" rx="6" fill="#2c3f6b"/>
+  <rect x="58" y="60" width="70" height="14" fill="#22301f"/>
+  <circle cx="93" cy="98" r="16" fill="#ead9a4"/>
+  <circle cx="99" cy="94" r="12" fill="#2c3f6b"/>
+  <path d="M140 78 C156 78 160 92 150 100 C160 104 154 118 142 116" stroke="#b8c0c8" stroke-width="4" fill="none"/>
+  <circle cx="146" cy="46" r="3" fill="#c2992e"/>
+  <circle cx="160" cy="58" r="2.5" fill="#c2992e"/>
+</svg>

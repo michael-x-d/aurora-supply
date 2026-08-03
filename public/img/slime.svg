@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Stabilized Slime Core">
+  <ellipse cx="100" cy="126" rx="46" ry="6" fill="#234f3b" opacity="0.4"/>
+  <path d="M100 34 C134 34 148 78 142 102 C138 120 120 126 100 126 C80 126 62 120 58 102 C52 78 66 34 100 34 Z" fill="#3b6ea4"/>
+  <path d="M100 42 C122 42 134 74 130 98 C127 112 114 118 100 118 Z" fill="#4f86bd"/>
+  <ellipse cx="84" cy="84" rx="6" ry="9" fill="#22301f"/>
+  <ellipse cx="116" cy="84" rx="6" ry="9" fill="#22301f"/>
+  <path d="M88 104 C96 110 104 110 112 104" stroke="#22301f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="82" cy="58" rx="8" ry="5" fill="#bfe3ea" opacity="0.8"/>
+</svg>

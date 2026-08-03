@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Polar Travel Mug">
+  <!-- lid -->
+  <rect x="66" y="30" width="68" height="14" rx="3" fill="#22301f"/>
+  <rect x="90" y="22" width="20" height="8" rx="2" fill="#c2992e"/>
+  <!-- tapered body -->
+  <polygon points="70,44 130,44 122,130 78,130" fill="#2f6b4f"/>
+  <!-- grip band -->
+  <polygon points="72,72 128,72 127,86 73,86" fill="#c2992e"/>
+  <!-- shading edge -->
+  <polygon points="118,44 130,44 122,130 112,130" fill="#234f3b"/>
+</svg>

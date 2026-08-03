@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Otherworld Music Box">
+  <rect x="52" y="76" width="96" height="52" fill="#5a3d24"/>
+  <path d="M52 76 L100 52 L148 76 Z" fill="#6b4a2c"/>
+  <rect x="52" y="76" width="96" height="8" fill="#c2992e"/>
+  <circle cx="100" cy="102" r="12" fill="#c2992e"/>
+  <circle cx="100" cy="102" r="5" fill="#22301f"/>
+  <path d="M136 44 L136 24 L150 20 L150 40" stroke="#22301f" stroke-width="4" fill="none"/>
+  <circle cx="132" cy="44" r="5" fill="#22301f"/>
+  <circle cx="146" cy="40" r="5" fill="#22301f"/>
+  <path d="M58 36 L58 24 L66 22 L66 34" stroke="#234f3b" stroke-width="3" fill="none"/>
+  <circle cx="55" cy="36" r="4" fill="#234f3b"/>
+  <circle cx="63" cy="34" r="4" fill="#234f3b"/>
+</svg>

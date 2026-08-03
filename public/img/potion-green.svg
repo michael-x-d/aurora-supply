@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Verdant Stamina Elixir">
+  <rect x="92" y="22" width="16" height="18" fill="#5a3d24"/>
+  <rect x="90" y="18" width="20" height="8" fill="#c2992e"/>
+  <path d="M92 40 L92 60 L78 128 L122 128 L108 60 L108 40 Z" fill="#dfe6ea"/>
+  <path d="M87 84 L113 84 L122 128 L78 128 Z" fill="#3f7d4e"/>
+  <circle cx="94" cy="102" r="4" fill="#7bb389"/>
+  <circle cx="108" cy="114" r="3" fill="#7bb389"/>
+</svg>

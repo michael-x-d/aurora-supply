@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Direwolf Fang">
+  <path d="M86 30 C118 34 128 44 126 58 C124 84 108 112 92 128 C88 100 78 62 82 40 Z" fill="#ead9a4"/>
+  <path d="M86 30 C102 34 112 42 114 54 C112 82 102 108 92 128 C90 100 82 60 84 40 Z" fill="#f4ecd4"/>
+  <rect x="80" y="26" width="48" height="12" rx="6" fill="#5a3d24"/>
+  <path d="M104 14 C96 18 94 24 96 28" stroke="#5a3d24" stroke-width="4" fill="none"/>
+</svg>

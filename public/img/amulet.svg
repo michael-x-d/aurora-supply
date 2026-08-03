@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Frostgem Amulet">
+  <path d="M56 20 C70 46 130 46 144 20" stroke="#b8c0c8" stroke-width="5" fill="none"/>
+  <circle cx="100" cy="44" r="6" fill="#b8c0c8"/>
+  <path d="M100 52 L122 74 L100 116 L78 74 Z" fill="#8fb7d4"/>
+  <path d="M100 52 L122 74 L100 84 Z" fill="#bfe3ea"/>
+  <path d="M100 52 L78 74 L100 84 Z" fill="#6ea0c4"/>
+</svg>

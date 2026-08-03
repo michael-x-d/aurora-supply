@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Aurora Desk Lamp">
+  <!-- light beam -->
+  <polygon points="103,62 139,80 164,138 62,138" fill="#ead9a4"/>
+  <!-- base -->
+  <rect x="56" y="128" width="88" height="10" fill="#22301f"/>
+  <rect x="92" y="120" width="16" height="8" fill="#22301f"/>
+  <!-- arm -->
+  <line x1="100" y1="120" x2="74" y2="66" stroke="#22301f" stroke-width="7" stroke-linecap="round"/>
+  <line x1="74" y1="66" x2="124" y2="44" stroke="#22301f" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="74" cy="66" r="5" fill="#c2992e"/>
+  <!-- shade -->
+  <polygon points="116,26 154,44 139,80 101,62" fill="#234f3b"/>
+  <!-- bulb -->
+  <circle cx="121" cy="71" r="7" fill="#c2992e"/>
+</svg>

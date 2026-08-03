@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Kodama Garden Figurine">
+  <ellipse cx="100" cy="132" rx="44" ry="8" fill="#234f3b"/>
+  <path d="M86 70 L114 70 L110 128 L90 128 Z" fill="#ead9a4"/>
+  <circle cx="100" cy="50" r="24" fill="#ead9a4"/>
+  <ellipse cx="92" cy="48" rx="4" ry="7" fill="#22301f"/>
+  <ellipse cx="110" cy="46" rx="4" ry="8" fill="#22301f"/>
+  <ellipse cx="101" cy="60" rx="3" ry="4" fill="#22301f"/>
+  <path d="M78 92 L64 84 M122 92 L136 86" stroke="#ead9a4" stroke-width="7" stroke-linecap="round"/>
+</svg>

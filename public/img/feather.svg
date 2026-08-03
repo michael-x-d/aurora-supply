@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Griffin Feather Quill">
+  <path d="M138 22 C104 30 72 62 60 104 L68 110 C104 96 130 62 138 22 Z" fill="#c2992e"/>
+  <path d="M138 22 C118 46 92 78 60 104 L64 107 C98 88 126 56 138 22 Z" fill="#e0b64a"/>
+  <path d="M60 104 L48 126" stroke="#5a3d24" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 130 L52 122" stroke="#22301f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M148 118 C140 122 120 124 108 122" stroke="#22301f" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Crimson Vigor Potion">
+  <rect x="92" y="24" width="16" height="20" fill="#5a3d24"/>
+  <rect x="90" y="20" width="20" height="8" fill="#c2992e"/>
+  <path d="M92 44 C92 58 66 66 66 96 C66 118 80 132 100 132 C120 132 134 118 134 96 C134 66 108 58 108 44 Z" fill="#dfe6ea"/>
+  <path d="M70 92 C74 84 126 84 130 92 C132 116 118 128 100 128 C82 128 68 116 70 92 Z" fill="#a43b3b"/>
+  <circle cx="88" cy="104" r="5" fill="#d46a6a"/>
+  <circle cx="110" cy="112" r="4" fill="#d46a6a"/>
+</svg>

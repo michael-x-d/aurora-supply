@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# next
+/.next
+/out
+
+# secrets — NEVER commit these (the workshop pre-hook also blocks the agent from writing here)
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# os
+.DS_Store
+
+# NOTE: data/*.json IS committed on purpose — it's the seed "database".
+# In a real app this would be a managed DB; here it's files so the workshop
+# can show a pre-write hook protecting them.
+
+# day-1 team-chat feed (runtime artifact of /api/chat)
+/workshop/.chat.json
+/workshop/.run-journal.jsonl

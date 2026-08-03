@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Aegis Round Shield">
+  <circle cx="100" cy="75" r="52" fill="#5a3d24"/>
+  <circle cx="100" cy="75" r="52" fill="none" stroke="#b8c0c8" stroke-width="8"/>
+  <path d="M100 23 A52 52 0 0 1 100 127 Z" fill="#6b4a2c"/>
+  <circle cx="100" cy="75" r="14" fill="#b8c0c8"/>
+  <circle cx="100" cy="75" r="6" fill="#22301f"/>
+  <path d="M100 33 L100 61 M100 89 L100 117 M58 75 L86 75 M114 75 L142 75" stroke="#22301f" stroke-width="4"/>
+</svg>

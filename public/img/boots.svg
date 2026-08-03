@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Seven-League Boots">
+  <path d="M52 34 L84 34 L84 96 L110 112 L110 128 L52 128 Z" fill="#5a3d24"/>
+  <rect x="52" y="120" width="58" height="10" fill="#22301f"/>
+  <rect x="52" y="34" width="32" height="12" fill="#c2992e"/>
+  <path d="M118 50 L146 50 L146 98 L168 110 L168 128 L118 128 Z" fill="#6b4a2c"/>
+  <rect x="118" y="120" width="50" height="10" fill="#22301f"/>
+  <rect x="118" y="50" width="28" height="10" fill="#c2992e"/>
+  <path d="M30 60 L44 60 M26 76 L42 76 M32 92 L44 92" stroke="#ead9a4" stroke-width="4" stroke-linecap="round"/>
+</svg>

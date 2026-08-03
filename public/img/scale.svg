@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Molted Wyvern Scale">
+  <path d="M100 20 C132 34 144 62 140 96 C136 118 118 130 100 130 C82 130 64 118 60 96 C56 62 68 34 100 20 Z" fill="#234f3b"/>
+  <path d="M100 30 C124 42 134 64 130 94 C127 112 114 122 100 122 Z" fill="#3f7d4e"/>
+  <path d="M100 30 C76 42 66 64 70 94 C73 112 86 122 100 122 Z" fill="#2c5f45"/>
+  <path d="M100 30 L100 122" stroke="#ead9a4" stroke-width="3" opacity="0.6"/>
+  <path d="M78 56 C92 50 108 50 122 56" stroke="#6d4aa0" stroke-width="3" fill="none" opacity="0.7"/>
+</svg>

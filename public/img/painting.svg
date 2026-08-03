@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Starry Fjord Oil Painting">
+  <rect x="36" y="22" width="128" height="102" fill="#c2992e"/>
+  <rect x="46" y="32" width="108" height="82" fill="#1c2b4a"/>
+  <path d="M46 114 L80 74 L104 100 L128 64 L154 114 Z" fill="#234f3b"/>
+  <path d="M46 100 C66 92 86 96 106 90 C126 84 140 88 154 82 L154 114 L46 114 Z" fill="#2c3f6b" opacity="0.7"/>
+  <circle cx="130" cy="48" r="9" fill="#ead9a4"/>
+  <circle cx="66" cy="44" r="3" fill="#ead9a4"/>
+  <circle cx="90" cy="52" r="3" fill="#ead9a4"/>
+  <circle cx="110" cy="40" r="3" fill="#ead9a4"/>
+</svg>

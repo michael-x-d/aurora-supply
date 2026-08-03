@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Borealis Notebook">
+  <!-- page block -->
+  <rect x="66" y="26" width="76" height="98" rx="4" fill="#fdfbf2"/>
+  <!-- cover -->
+  <rect x="60" y="22" width="76" height="98" rx="4" fill="#234f3b"/>
+  <!-- spine -->
+  <rect x="60" y="22" width="10" height="98" fill="#22301f"/>
+  <!-- elastic band -->
+  <rect x="118" y="22" width="7" height="98" fill="#c2992e"/>
+  <!-- triple-triangle emblem -->
+  <polygon points="94,58 101,70 87,70" fill="#c2992e"/>
+  <polygon points="87,72 94,84 80,84" fill="#c2992e"/>
+  <polygon points="101,72 108,84 94,84" fill="#c2992e"/>
+</svg>
