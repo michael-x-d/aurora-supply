@@ -58,3 +58,9 @@ Background task which runs regularly
 day3 - hooks and .claude
 https://code.claude.com/docs/en/claude-directory
 https://code.claude.com/docs/en/hooks
+
+
+day4 - autonomous claude
+claude.ai/code/routines
+https://code.claude.com/docs/en/headless
+https://code.claude.com/docs/en/cli-reference

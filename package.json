@@ -11,7 +11,8 @@
     "lint": "next lint",
     "test": "vitest run",
     "test:watch": "vitest",
-    "seed": "node scripts/seed.js"
+    "seed": "node scripts/seed.js",
+    "lint:claude": "git diff main | claude -p \"you are a typo linter. for each typo in this diff, report filename:line on one line and the issue on the next. return nothing else.\""
   },
   "dependencies": {
     "next": "14.2.5",
