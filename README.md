@@ -54,3 +54,7 @@ Background task with a definite end point
 `/goal`
 Background task which runs regularly
 `/loop`
+
+day3 - hooks and .claude
+https://code.claude.com/docs/en/claude-directory
+https://code.claude.com/docs/en/hooks

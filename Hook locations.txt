@@ -1,0 +1,4 @@
+~/.claude/settings.json Use scope
+.claude/settings.json single project
+.claude/settings.local.json own scope
+

@@ -1,0 +1,3 @@
+mcp__github__search_repositories: GitHub server’s search tool
+
+mcp__brave-search__.* matches all tools from a server whose name contains a hyphen
