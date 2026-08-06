@@ -10,6 +10,8 @@
 .env.local
 .env.*.local
 
+CLAUDE.local.md
+
 # logs
 *.log
 npm-debug.log*
