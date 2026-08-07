@@ -1,0 +1,26 @@
+[project]
+name = "aurora-notebook"
+version = "0.1.0"
+description = "Workshop notebook: Claude API (Messages, tools, thinking) and the Claude Agent SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+  # Claude API client — client.messages.create, tool use, thinking blocks
+  "anthropic>=0.105.2,<1.0",
+  # Claude Agent SDK — query(), ClaudeAgentOptions, AssistantMessage, TextBlock
+  "claude-agent-sdk>=0.2.87,<0.3",
+  # load_dotenv / find_dotenv for ANTHROPIC_API_KEY
+  "python-dotenv>=1.2.2,<2.0",
+]
+
+[dependency-groups]
+# Everything needed to actually open and run the .ipynb.
+# Installed by default with `uv sync`; skip with `uv sync --no-dev`.
+dev = [
+  "ipykernel>=7.2.0",
+  "jupyterlab>=4.5.7",
+]
+
+[tool.uv]
+package = false

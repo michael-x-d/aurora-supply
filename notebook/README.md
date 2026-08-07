@@ -1,0 +1,131 @@
+# Claude Agent SDK notebook
+
+`claude-agent-sdk.ipynb` is the workshop notebook that walks from a plain Claude
+API call up to a hand-rolled agentic loop, then contrasts it with the Claude
+Agent SDK doing the same job for you.
+
+What it covers, in order:
+
+1. **Agent SDK** — `query()` + `ClaudeAgentOptions` (cwd, `setting_sources`,
+   `allowed_tools`, `max_turns`), streaming `AssistantMessage` / `TextBlock`.
+2. **OpenTelemetry** — what Claude Code exports (metrics, events, traces) and a
+   sample collector config. Reference only; nothing to run.
+3. **Claude API basics** — `client.messages.create`, keeping a `messages` array,
+   multi-turn memory.
+4. **Tool use** — a JSON tool schema, reading the `tool_use` block, running the
+   tool yourself, feeding back a `tool_result`, and bubbling tool errors with
+   `is_error: True`.
+5. **Thinking blocks** and **stop reasons**.
+6. **The agentic loop** — `run_conversation`: call → run tools → append results
+   → repeat until `stop_reason != "tool_use"`.
+
+## Requirements
+
+| Thing | Version | Why |
+|---|---|---|
+| Python | 3.10+ | `claude-agent-sdk` floor; the notebook kernel is 3.10.12 |
+| [uv](https://docs.astral.sh/uv/) | 0.10+ | dependency install + venv |
+| Node.js | 18+ | the Agent SDK shells out to the Claude Code CLI |
+| Claude Code CLI | any recent | only needed for the Agent SDK cell (cell 1) |
+| Anthropic API key | — | every cell that calls the API |
+
+Python packages are declared in `pyproject.toml` (`requirements.txt` mirrors it
+for plain pip):
+
+- `anthropic` — the Claude API client
+- `claude-agent-sdk` — `query`, `ClaudeAgentOptions`, message types
+- `python-dotenv` — `load_dotenv(find_dotenv())` in the setup cell
+- `ipykernel` + `jupyterlab` (dev group) — to open and run the notebook
+
+## Setup
+
+```bash
+cd notebook
+
+# 1. install deps into ./.venv (creates uv.lock on first run)
+uv sync
+
+# 2. add your API key
+cp .env.example .env
+$EDITOR .env          # ANTHROPIC_API_KEY=sk-ant-...
+
+# 3. launch
+uv run jupyter lab claude-agent-sdk.ipynb
+```
+
+`find_dotenv()` walks *upward* from the notebook, so a key already set in the
+repo-root env file is picked up without a local copy. An exported
+`ANTHROPIC_API_KEY` in your shell also works — the setup cell only raises if
+neither source provides one.
+
+If you'd rather run the notebook from an editor (VS Code, Cursor) instead of
+JupyterLab, register the venv as a kernel once and then select
+**aurora-notebook** as the kernel:
+
+```bash
+uv run python -m ipykernel install --user --name aurora-notebook \
+  --display-name "Python (aurora-notebook)"
+```
+
+The Agent SDK cell additionally needs the CLI on `PATH`:
+
+```bash
+npm install -g @anthropic-ai/claude-code
+claude --version
+```
+
+### Without uv
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+jupyter lab claude-agent-sdk.ipynb
+```
+
+## Running the cells
+
+Run **"Run this cell first (one-time setup)"** before anything below it — it
+loads the key and defines `client` and `model`. Cells after that build on each
+other (`messages`, `add_user_message`, `chat`, the tool schemas), so run them
+top to bottom; jumping into the middle gives you `NameError`.
+
+Two cells redefine earlier helpers on purpose: the thinking-mode cell replaces
+`chat` with a version that takes `system` / `temperature` / `thinking`. If you
+re-run an earlier cell afterwards, you get the *newer* `chat`.
+
+The model is `claude-haiku-4-5` — cheap and fast, and it still accepts
+`temperature`. Every run costs a small amount of real API credit.
+
+## Caution: the first cell deletes a folder
+
+Cell 1 passes `cwd=".../aurora-supply"` with
+`allowed_tools=["Bash(mkdir:*)", "Bash(rm:*)"]` and the prompt *"delete the
+./temp folder using rm -rf"*. Pre-approving `rm` means the agent runs it without
+asking. It targets `temp/`, but it is pointed at the real repo — read the cell
+before you run it, and change `cwd` to a scratch directory if you want to be
+sure. `setting_sources=["user", "project", "local"]` also means the repo's
+`.claude/` hooks and settings apply to that run.
+
+## Troubleshooting
+
+- **`RuntimeError: No Claude key`** — the setup cell found no `ANTHROPIC_API_KEY`
+  in the environment or in any env file up the tree. Check the file is named
+  `.env` (not `.env.txt`) and restart the kernel; `load_dotenv` runs once.
+- **`ModuleNotFoundError: claude_agent_sdk`** — the notebook is attached to the
+  wrong kernel. Pick the one from `notebook/.venv`, or launch with
+  `uv run jupyter lab`.
+- **`Fail to get yarn configuration ... Dynamic require of "util" is not
+  supported`** on `jupyter lab` startup — harmless noise from JupyterLab probing
+  Node for extension builds. Lab still starts.
+- **Agent SDK cell hangs or errors about the CLI** — `claude` isn't on `PATH`.
+  Install it with npm (above) and restart the kernel so it inherits the new
+  `PATH`.
+
+## Notes
+
+- `.env` is gitignored; `.env.example` is the template. Never commit a real key.
+- `uv.lock` is generated by `uv sync` — commit it if you want the workshop
+  reproducible across machines.
+- This folder is self-contained Python and has nothing to do with the Next.js
+  app in the parent directory; `npm test` does not touch it.

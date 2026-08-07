@@ -1,0 +1,7 @@
+# python venv created by `uv sync`
+.venv/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/

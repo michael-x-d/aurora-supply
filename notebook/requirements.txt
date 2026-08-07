@@ -1,0 +1,10 @@
+# Plain-pip equivalent of pyproject.toml, for people not using uv.
+# Preferred path is `uv sync` — see README.md.
+
+anthropic>=0.105.2,<1.0
+claude-agent-sdk>=0.2.87,<0.3
+python-dotenv>=1.2.2,<2.0
+
+# Needed to open and run the notebook itself
+ipykernel>=7.2.0
+jupyterlab>=4.5.7
